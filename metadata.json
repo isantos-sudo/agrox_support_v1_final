@@ -1,0 +1,7 @@
+{
+  "name": "Agrox Support Chat",
+  "description": "Internal support chat interface for Agrox team using n8n webhook integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

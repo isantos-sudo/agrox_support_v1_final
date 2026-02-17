@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AgroX Tech Support</title>
+    <!-- Importing Brand Fonts: Rubik (Primary), Montserrat (Body - Metropolis alternative), Nunito (Decorative) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Nunito:wght@400;600;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Montserrat', 'sans-serif'], // Replacing Metropolis
+              rubik: ['Rubik', 'sans-serif'],
+              nunito: ['Nunito', 'sans-serif'],
+            },
+            colors: {
+              agrox: {
+                darkest: '#003501',  // Page 11
+                primary: '#1a4a1b',  // Page 11
+                medium: '#335D34',   // Page 11
+                light: '#5AC954',    // Page 11
+                lighter: '#78D373',  // Page 11
+                yellow: '#F6D100',   // Page 12
+                bg: '#F0FAEF',       // Page 11 (Light background)
+                text: '#1A1A1A',     // Page 11
+                gray: '#F2F2F2'      // Page 11
+              }
+            },
+            backgroundImage: {
+              'hex-pattern': "url(\"data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 0l10.392 6v12L12 24 1.608 18V6L12 0z' fill='%235AC954' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E\")",
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@^0.574.0",
+    "uuid": "https://esm.sh/uuid@^13.0.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react-markdown": "https://esm.sh/react-markdown@9.0.1?bundle"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
